@@ -1,0 +1,65 @@
+{
+    "name": "gp10devhts/laravel-ugsms",
+    "description": "A Laravel package providing a clean, developer-friendly integration with the UGSMS SMS API v2.",
+    "keywords": [
+        "laravel",
+        "sms",
+        "ugsms",
+        "uganda",
+        "mobile-money"
+    ],
+    "homepage": "https://github.com/GP10DevHTS/laravel-ugsms",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "GP10DevHTS",
+            "homepage": "https://github.com/GP10DevHTS"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.5|^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "GP10DevHTS\\UgSms\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "GP10DevHTS\\UgSms\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "GP10DevHTS\\UgSms\\UgSmsServiceProvider"
+            ],
+            "aliases": {
+                "UgSms": "GP10DevHTS\\UgSms\\Facades\\UgSms"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "support": {
+        "issues": "https://github.com/GP10DevHTS/laravel-ugsms/issues",
+        "source": "https://github.com/GP10DevHTS/laravel-ugsms"
+    }
+}
